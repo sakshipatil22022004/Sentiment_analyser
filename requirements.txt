@@ -1,0 +1,16 @@
+transformers
+datasets
+torch
+scikit-learn
+pandas
+numpy
+sentencepiece
+joblib
+tqdm
+fastapi
+uvicorn[standard]
+transformers>=4.57.3
+torch
+joblib
+numpy
+
